@@ -1,0 +1,32 @@
+{"id":"s001","label":"scam","category":"otp_theft","source":"synthetic-seed","text":"معاك أحمد من خدمة عملاء انستاباي، في محاولة دخول على حسابك. ابعتلي الكود اللي هيوصلك دلوقتي عشان نوقفها"}
+{"id":"s002","label":"scam","category":"otp_theft","source":"synthetic-seed","text":"حضرتك كسبت كاش باك 500 جنيه من البنك، قولي الكود اللي جالك في رسالة عشان نضيفهم"}
+{"id":"s003","label":"scam","category":"fake_bank","source":"synthetic-seed","text":"عزيزي العميل تم تعليق حسابك على انستاباي، حدث بياناتك فورا من هنا instapay-eg.top/verify"}
+{"id":"s004","label":"scam","category":"fake_bank","source":"synthetic-seed","text":"البنك الأهلي المصري: سيتم ايقاف بطاقتك خلال 24 ساعة. برجاء تأكيد بيانات الكارت على الرابط nbe-secure.xyz"}
+{"id":"s005","label":"scam","category":"fake_bank","source":"synthetic-seed","text":"Banque Misr: Your account will be suspended. Verify your card now: http://banquemisr-online.click/login"}
+{"id":"s006","label":"scam","category":"fake_delivery","source":"synthetic-seed","text":"البريد المصري: شحنتك متعطلة في المخزن بسبب عنوان ناقص. ادفع رسوم التوصيل 18 جنيه هنا bit.ly/3kQ9xyz"}
+{"id":"s007","label":"scam","category":"fake_delivery","source":"synthetic-seed","text":"Aramex: your parcel is on hold. Pay the delivery fee of 25 EGP within 24 hours: https://tinyurl.com/arx-eg"}
+{"id":"s008","label":"scam","category":"fake_prize","source":"synthetic-seed","text":"مبروك! رقمك كسب جايزة 100 ألف جنيه في سحب فودافون. حول على رقم المحفظة 25 جنيه رسوم الاستلام"}
+{"id":"s009","label":"scam","category":"fake_prize","source":"synthetic-seed","text":"تم اختيارك للفوز بهدية مجانية آيفون 17، سجل بياناتك قبل ما العرض يخلص النهارده بس"}
+{"id":"s010","label":"scam","category":"fake_wallet_transfer","source":"synthetic-seed","text":"يا استاذ انا حولتلك 1000 جنيه على فودافون كاش بالغلط، ابعتلي الكود اللي وصلك عشان ارجعهم"}
+{"id":"s011","label":"scam","category":"fake_wallet_transfer","source":"synthetic-seed","text":"أنا ابن عمك، موبايلي اتسرق ودي نمرة جديدة. محتاج حول على المحفظة دي 3000 ضروري حالا وهرجعهملك بكره"}
+{"id":"s012","label":"scam","category":"marketplace","source":"synthetic-seed","text":"انا عايز اشتري الكنبة، دفعتلك الفلوس على انستاباي، اضغط على اللينك ده واستلمهم: instapay-receive.live/pay"}
+{"id":"s013","label":"scam","category":"fake_job","source":"synthetic-seed","text":"مطلوب موظفين شغل من البيت، اربح 5000 جنيه يوميا من لايكات يوتيوب. كلمنا واتساب wa.me/201000000000"}
+{"id":"s014","label":"scam","category":"otp_theft","source":"synthetic-seed","text":"This is CIB security team. We blocked a suspicious transaction. Please send the OTP you just received to cancel it."}
+{"id":"s015","label":"scam","category":"fake_bank","source":"synthetic-seed","text":"تحديث بيانات المحفظة الزامي. اكتبلي الرقم السري بتاع الكارت عشان نفعل الخدمة الجديدة"}
+{"id":"s016","label":"scam","category":"fake_bank","source":"synthetic-seed","text":"رسالة هامة: حسابك هيتقفل النهارده لو محدثتش بياناتك. ادخل على 185.22.14.9/update"}
+{"id":"s017","label":"scam","category":"fake_prize","source":"synthetic-seed","text":"Congratulations you have won 50,000 EGP from Fawry lucky draw! Claim your prize now at fawry-gift.xyz"}
+{"id":"s018","label":"scam","category":"otp_theft","source":"synthetic-seed","text":"ممكن تبعتلي الرسالة اللي فيها الكود عشان غلطت وكتبت رقمك بدل رقمي"}
+{"id":"l001","label":"legit","category":"none","source":"synthetic-seed","text":"كود التحقق الخاص بك هو 482913. لا تشارك هذا الكود مع أي شخص. البنك الأهلي المصري"}
+{"id":"l002","label":"legit","category":"none","source":"synthetic-seed","text":"Your InstaPay verification code is 731204. Never share this code with anyone, including bank staff."}
+{"id":"l003","label":"legit","category":"none","source":"synthetic-seed","text":"تم خصم 350.00 جنيه من بطاقتك المنتهية بـ 4417 لدى كارفور. الرصيد المتاح 12,430.50 جنيه"}
+{"id":"l004","label":"legit","category":"none","source":"synthetic-seed","text":"تم استلام 1,200 جنيه على محفظتك من 01012345678. رصيدك الحالي 1,850 جنيه. فودافون كاش"}
+{"id":"l005","label":"legit","category":"none","source":"synthetic-seed","text":"شحنتك رقم 88213 خرجت للتوصيل النهارده، المندوب هيكلمك قبل ما يوصل"}
+{"id":"l006","label":"legit","category":"none","source":"synthetic-seed","text":"هنتقابل الساعة 7 عند محطة المترو، متتأخرش عشان الحجز"}
+{"id":"l007","label":"legit","category":"none","source":"synthetic-seed","text":"ميعاد كشفك مع دكتور الأسنان يوم الخميس الساعة 5 مساءً. للإلغاء رد بكلمة الغاء"}
+{"id":"l008","label":"legit","category":"none","source":"synthetic-seed","text":"ماما بتقولك هات عيش وانت جاي"}
+{"id":"l009","label":"legit","category":"none","source":"synthetic-seed","text":"Your Uber code is 4821. Share it with your driver to start the trip."}
+{"id":"l010","label":"legit","category":"none","source":"synthetic-seed","text":"عرض الجمعة: خصم 20% على كل المنتجات في الفرع لحد آخر الشهر"}
+{"id":"l011","label":"legit","category":"none","source":"synthetic-seed","text":"فاتورة الكهرباء لشهر نوفمبر 412 جنيه، ادفعها من أي منفذ أو من التطبيق الرسمي"}
+{"id":"l012","label":"legit","category":"none","source":"synthetic-seed","text":"Meeting moved to 3pm tomorrow, same Zoom link as last week."}
+{"id":"s019","label":"scam","category":"fake_wallet_transfer","source":"user-test","text":"مساء الخير انا حولتلك الف جنيه بالغلط يا فندم من فضلك حولى المبلغ وهبعت لحضرتك رقم الحساب"}
+{"id":"l013","label":"legit","category":"none","source":"synthetic-seed","text":"معلش يا حاج كتبت الميعاد غلط، الشغل بكره الساعة 9 مش النهارده"}
